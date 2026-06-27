@@ -1,0 +1,481 @@
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+    font-family:'Poppins',sans-serif;
+
+}
+
+body{
+
+    overflow:hidden;
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#000;
+
+}
+
+.background{
+
+    position:fixed;
+
+    width:100%;
+
+    height:100%;
+
+    background-image:url("background/bg1.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    animation:bgZoom 20s infinite alternate;
+
+    transition:1s;
+
+    z-index:-3;
+
+}
+
+.background::after{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:rgba(0,0,0,.45);
+
+    backdrop-filter:blur(3px);
+
+}
+
+@keyframes bgZoom{
+
+    from{
+
+        transform:scale(1);
+
+    }
+
+    to{
+
+        transform:scale(1.15);
+
+    }
+
+}
+
+#stars{
+
+    position:fixed;
+
+    width:100%;
+
+    height:100%;
+
+    z-index:-2;
+
+}
+
+.card{
+
+    width:380px;
+
+    max-width:90%;
+
+    padding:35px;
+
+    border-radius:25px;
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.2);
+
+    text-align:center;
+
+    color:white;
+
+    box-shadow:0 0 40px rgba(0,0,0,.5);
+
+    animation:fadeUp 1.3s;
+
+}
+
+@keyframes fadeUp{
+
+0%{
+
+opacity:0;
+
+transform:translateY(40px);
+
+}
+
+100%{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+.avatar{
+
+width:150px;
+
+height:150px;
+
+border-radius:50%;
+
+object-fit:cover;
+
+border:5px solid white;
+
+animation:rgb 5s linear infinite, float 4s ease-in-out infinite;
+
+box-shadow:0 0 35px #00ffff;
+
+}
+
+@keyframes float{
+
+0%,100%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-12px);
+
+}
+
+}
+
+@keyframes rgb{
+
+0%{
+
+box-shadow:0 0 30px red;
+
+}
+
+25%{
+
+box-shadow:0 0 30px blue;
+
+}
+
+50%{
+
+box-shadow:0 0 30px cyan;
+
+}
+
+75%{
+
+box-shadow:0 0 30px lime;
+
+}
+
+100%{
+
+box-shadow:0 0 30px red;
+
+}
+
+}
+
+h1{
+
+margin-top:20px;
+
+font-size:38px;
+
+font-weight:700;
+
+}
+
+#typing{
+
+margin-top:12px;
+
+font-size:18px;
+
+color:#ddd;
+
+height:30px;
+
+letter-spacing:1px;
+
+}
+
+.buttons{
+
+margin-top:30px;
+
+display:flex;
+
+flex-direction:column;
+
+gap:15px;
+
+}
+.btn{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:10px;
+
+    text-decoration:none;
+
+    color:white;
+
+    padding:15px;
+
+    border-radius:15px;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    transition:.4s;
+
+    background:rgba(255,255,255,.12);
+
+    border:1px solid rgba(255,255,255,.15);
+
+}
+
+.btn:hover{
+
+    transform:translateY(-5px) scale(1.03);
+
+    background:rgba(255,255,255,.25);
+
+    box-shadow:0 0 20px rgba(255,255,255,.5);
+
+}
+
+.facebook:hover{
+
+    box-shadow:0 0 25px #1877f2;
+
+}
+
+.zalo:hover{
+
+    box-shadow:0 0 25px #0068ff;
+
+}
+
+.tiktok:hover{
+
+    box-shadow:0 0 25px #ff0050;
+
+}
+
+.discord:hover{
+
+    box-shadow:0 0 25px #5865f2;
+
+}
+
+.btn img{
+
+    width:24px;
+
+    height:24px;
+
+}
+
+.music{
+
+    margin-top:30px;
+
+}
+
+.music button{
+
+    width:100%;
+
+    padding:14px;
+
+    border:none;
+
+    border-radius:15px;
+
+    cursor:pointer;
+
+    font-size:17px;
+
+    font-weight:bold;
+
+    color:white;
+
+    background:linear-gradient(90deg,#6a11cb,#2575fc);
+
+    transition:.4s;
+
+}
+
+.music button:hover{
+
+    transform:scale(1.05);
+
+    box-shadow:0 0 25px #00e5ff;
+
+}
+
+.clock{
+
+    margin-top:25px;
+
+    font-size:22px;
+
+    font-weight:600;
+
+    color:#ffffff;
+
+    text-shadow:0 0 15px cyan;
+
+}
+
+@media(max-width:600px){
+
+.card{
+
+    width:92%;
+
+    padding:25px;
+
+}
+
+.avatar{
+
+    width:120px;
+
+    height:120px;
+
+}
+
+h1{
+
+    font-size:30px;
+
+}
+
+#typing{
+
+    font-size:16px;
+
+}
+
+.btn{
+
+    font-size:16px;
+
+    padding:13px;
+
+}
+
+.music button{
+
+    font-size:16px;
+
+}
+
+.clock{
+
+    font-size:18px;
+
+}
+
+}
+.particle{
+
+position:fixed;
+
+bottom:-20px;
+
+width:8px;
+
+height:8px;
+
+background:white;
+
+border-radius:50%;
+
+opacity:.7;
+
+animation:fly linear forwards;
+
+}
+
+@keyframes fly{
+
+0%{
+
+transform:translateY(0);
+
+opacity:0;
+
+}
+
+30%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(-110vh);
+
+opacity:0;
+
+}
+
+}
+
+@keyframes heart{
+
+0%{
+
+transform:translateY(0) scale(1);
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(-120px) scale(2);
+
+opacity:0;
+
+}
+
+}
